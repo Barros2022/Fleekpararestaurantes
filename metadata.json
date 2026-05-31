@@ -1,5 +1,3 @@
 {
-  "name": "Fleek",
-  "description": "Sistema de avaliação de atendimento de garçons por QR Code.",
-  "requestFramePermissions": []
+  "extends": "next"
 }

@@ -1,6 +1,11 @@
-/// <reference types="next" />
-/// <reference types="next/image-types/global" />
-/// <reference path="./.next/types/routes.d.ts" />
+import { defineConfig } from "eslint/config";
+import next from "eslint-config-next";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-// NOTE: This file should not be edited
-// see https://nextjs.org/docs/app/api-reference/config/typescript for more information.
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+export default defineConfig([{
+    extends: [...next],
+}]);
